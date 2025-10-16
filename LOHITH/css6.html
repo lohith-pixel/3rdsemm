@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+      background-color: #1b5998; /* light gray background */
+    }
+
+    .login-box {
+      width: 550px;
+      margin: 300px auto;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    .login-box h2 {
+      text-align:left;
+      margin-top: 80px;
+    }
+
+    .btn-custom {
+      background-color: #007bff;
+      color: white;
+    }
+    .btn-custom:hover {
+      background-color: #0056b3;
+    }
+  </style>
+<body>
+    <div class="login-box">
+        <h2 class="h2">Registration Form</h2>
+
+        <form>
+            <div>
+                <label for="text">Full Name: </label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label for="text">Date of Birth: </label>
+                <input type="date">
+            </div>
+
+            <div>
+                <label for="text">Gender: </label>
+                <select id="gender" name="gender">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="text">Address: </label>
+                <textarea id="address"></textarea>
+                
+            </div>
+
+            <div>
+                <label for="text">State: </label>
+                <select id="State" name="State">
+                <option value="text">karnataka</option>
+                <option value="text">kerala</option>
+                <option value="text">mumbai</option>
+                <option value="text">andra</option>
+                <option value="text">tamil nadhu</option>
+                <option value="text">kerala</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="text">Pincode: </label>
+                <input type="pincode">
+            </div>
+
+            <div>
+                <label for="text">Mobile Number: </label>
+                <input type="Mobile Number">
+            </div>
+
+             <div>
+                <label for="text">Email-id: </label>
+                <input type="email">
+            </div>
+
+            <div>
+                <label for="file">Uploadimage: </label>
+                <input type="file">
+            </div>
+
+            <div>
+                <label for="file">Upload Signature: </label>
+                <input type="file">
+            </div>
+
+            <button>Submit</button>
+            <button>Reset</button>
+
+
+
+
+
+
+
+
+        </form>
+
+    </div>
+</body>
+</html>
